@@ -52,9 +52,9 @@ Nginx configuration file 🕓 17m   ▍░░░░░░░░░░░░░  
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/7643b2d2c095ae2572bdd1e1b729515f" target="_blank">🎮 最近我在玩…</a>
 ```text
-🎮 Phantom Blade Zero               🕘 3 hrs 26 mins
+🎮 Phantom Blade Zero               🕘 2 hrs 26 mins
 🎮 Forza Horizon 6                  🕘 3 hrs 50 mins
-🎮 OCTOPATH TRAVELER II             🕘 0 hrs 58 mins
+🎮 OCTOPATH TRAVELER II             🕘 2 hrs 31 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
