@@ -55,7 +55,7 @@ Nginx configuration file 🕓 17m   ▍░░░░░░░░░░░░░  
 🎮 Phantom Blade Zero               🕘 1 hrs 27 mins
 🎮 Forza Horizon 6                  🕘 1 hrs 14 mins
 🎮 Shape of Dreams                  🕘 1 hrs 31 mins
-🎮 OCTOPATH TRAVELER II             🕘 5 hrs 8 mins
+🎮 OCTOPATH TRAVELER II             🕘 4 hrs 8 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
