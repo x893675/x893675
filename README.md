@@ -52,9 +52,8 @@ Nginx configuration file 🕓 17m   ▍░░░░░░░░░░░░░  
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/7643b2d2c095ae2572bdd1e1b729515f" target="_blank">🎮 最近我在玩…</a>
 ```text
-🎮 Forza Horizon 6                  🕘 1 hrs 14 mins
-🎮 Shape of Dreams                  🕘 1 hrs 31 mins
-🎮 ELDEN RING NIGHTREIGN            🕘 3 hrs 47 mins
+🎮 ELDEN RING NIGHTREIGN            🕘 8 hrs 28 mins
+🎮 Blender                          🕘 3 hrs 40 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
