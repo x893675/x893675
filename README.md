@@ -52,7 +52,7 @@ Nginx configuration file 🕓 17m   ▍░░░░░░░░░░░░░  
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/7643b2d2c095ae2572bdd1e1b729515f" target="_blank">🎮 最近我在玩…</a>
 ```text
-🎮 ELDEN RING NIGHTREIGN            🕘 8 hrs 28 mins
+🎮 ELDEN RING NIGHTREIGN            🕘 10 hrs 16 mins
 🎮 Blender                          🕘 3 hrs 40 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
